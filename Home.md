@@ -10,16 +10,16 @@ To use it.
 
 **Than to download image.**
 
-> imageDownloader.downloadImageForPath(imgPath: URL) { (image) in
->             imageView.Image = image
->         }
+ `imageDownloader.downloadImageForPath(imgPath: URL) { (image) in`
+             `imageView.Image = image`
+      `}`
 
-**To Use in Tableview. **
+To Use in Tableview. 
 
- imageDownloader.downloadImageForPath(imgPath: URL) { (image) in
-            if let cell = tableView.cellForRow(at: indexPath) as? MyCell {
-                cell.iconImage?.image = image
-            }
-        }
+ `imageDownloader.downloadImageForPath(imgPath: URL) { (image) in`
+            `if let cell = tableView.cellForRow(at: indexPath) as? MyCell {`
+                `cell.iconImage?.image = image`
+            `}`
+        `}`
  
  
