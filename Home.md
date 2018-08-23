@@ -10,9 +10,9 @@ To use it.
 
 **Than to download image.**
 
-`imageDownloader.downloadImageForPath(imgPath: URL) { (image) in`
-            `imageView.Image = image`
-        `}`
+> `imageDownloader.downloadImageForPath(imgPath: URL) { (image) in`
+>             `imageView.Image = image`
+>         `}`
 
 **To Use in Tableview. **
 
