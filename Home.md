@@ -17,8 +17,10 @@ To use it.
 To Use in Tableview. 
 
  `imageDownloader.downloadImageForPath(imgPath: URL) { (image) in`
-            `if let cell = tableView.cellForRow(at: indexPath) as? MyCell {`
-                `cell.iconImage?.image = image`
+            
+         `if let cell = tableView.cellForRow(at: indexPath) as? MyCell {`
+                
+             `cell.iconImage?.image = image`
             `}`
         `}`
  
